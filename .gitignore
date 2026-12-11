@@ -1,0 +1,10 @@
+# Środowisko wirtualne Pythona
+.venv/
+venv/
+
+# Pliki PyCharma
+.idea/
+
+# Pliki tymczasowe Pythona
+__pycache__/
+*.pyc
